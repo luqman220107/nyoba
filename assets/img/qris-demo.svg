@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="QRIS demo">
+  <rect width="300" height="300" fill="#fff"/>
+  <rect x="10" y="10" width="280" height="280" rx="12" fill="#fff" stroke="#202020" stroke-width="4"/>
+  <g fill="#202020">
+    <rect x="35" y="35" width="70" height="70"/>
+    <rect x="195" y="35" width="70" height="70"/>
+    <rect x="35" y="195" width="70" height="70"/>
+    <rect x="50" y="50" width="40" height="40" fill="#fff"/>
+    <rect x="210" y="50" width="40" height="40" fill="#fff"/>
+    <rect x="50" y="210" width="40" height="40" fill="#fff"/>
+  </g>
+  <g fill="#202020">
+    <rect x="125" y="35" width="15" height="15"/><rect x="155" y="35" width="15" height="15"/>
+    <rect x="125" y="65" width="15" height="15"/><rect x="155" y="65" width="15" height="15"/>
+    <rect x="125" y="95" width="15" height="15"/><rect x="155" y="125" width="15" height="15"/>
+    <rect x="125" y="155" width="15" height="15"/><rect x="155" y="155" width="15" height="15"/>
+    <rect x="125" y="185" width="15" height="15"/><rect x="155" y="215" width="15" height="15"/>
+    <rect x="185" y="125" width="15" height="15"/><rect x="215" y="125" width="15" height="15"/>
+    <rect x="245" y="125" width="15" height="15"/><rect x="185" y="155" width="15" height="15"/>
+    <rect x="215" y="185" width="15" height="15"/><rect x="245" y="215" width="15" height="15"/>
+  </g>
+  <text x="150" y="280" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#202020">QRIS DEMO</text>
+</svg>

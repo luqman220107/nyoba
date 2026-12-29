@@ -1,0 +1,7 @@
+includes/config.local.php
+data/uploads/*
+data/cache/*.json
+data/*.json
+!data/cache/.gitkeep
+.DS_Store
+Thumbs.db
